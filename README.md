@@ -1,6 +1,10 @@
 # 球星卡价值分析系统 (Star Card Analyzer)
 
 <p align="center">
+  <b>中文</b> | <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
   <img src="assets/app_icon.png" alt="Star Card Analyzer" width="160">
 </p>
 
